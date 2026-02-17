@@ -1,307 +1,351 @@
 export const clinic = {
-  // === IDENTIDAD ===
-  name: "Centro Estética CyM",
-  logo: "/images/logo.jpg" as string | null,
-  tagline: "Tu Centro de Belleza en Puertollano",
-  description: "Centro Estética CyM es un centro de belleza integral en Puertollano especializado en micropigmentación, microblading, depilación láser y tratamientos faciales. Profesionales cualificados para realzar tu belleza natural.",
-
-  // === PALETA (Elegante/Spa) ===
+  name: "Reparaciones Eléctricas Sevilla S.L.U",
+  logo: "/images/logo.png",
+  tagline: "Electricistas urgentes en Ciudad Real - Respuesta en minutos",
+  description: "Reparaciones Eléctricas Sevilla S.L.U es tu servicio de electricidad de confianza en Ciudad Real. Especialistas en reparaciones urgentes, instalaciones eléctricas, cuadros eléctricos y todo tipo de averías. Con 5 estrellas en Google y 34 reseñas, ofrecemos respuesta inmediata, disponibilidad 24/7 y profesionales que llegan en minutos. Servicio rápido, limpio y garantizado.",
   colors: {
-    primary: "#C9A86C",      // Dorado elegante
-    secondary: "#2D2D2D",    // Gris sofisticado
-    accent: "#D4A574",       // Rosa champán
-    neutral: "#FAF8F5",      // Crema cálido
+    primary: "#6ca7c0",
+    secondary: "#20323a",
+    accent: "#85bacb",
+    neutral: "#f3f8fa"
   },
-
-  // === CONTACTO ===
-  phone: "629 61 04 71",
-  whatsapp: "+34629610471",
-  whatsappMessage: "Hola, me gustaría solicitar información sobre vuestros tratamientos de estética.",
-  email: "info@esteticacym.es",
-
-  // === UBICACIÓN ===
+  phone: "687 00 37 19",
+  whatsapp: "+34687003719",
+  whatsappMessage: "Hola, me gustaría solicitar presupuesto para un trabajo en mi domicilio.",
+  email: "",
   address: {
-    street: "C. Numancia, 40",
-    city: "Puertollano",
-    province: "Ciudad Real",
-    postalCode: "13500",
-    country: "España",
+    street: "C. Valle de Alcudia, 17, nave 2, 13700 Tomelloso, Ciudad Real, España",
+    city: "Ciudad Real",
+    province: "Toledo",
+    postalCode: "13700",
+    country: "España"
   },
-  googleMapsUrl: "https://maps.google.com/?q=C.+Numancia+40+Puertollano",
-  googleMapsEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3144.5!2d-4.1078!3d38.6872!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd6d1f1a8a8a8a8a%3A0x0!2sC.+Numancia%2C+40%2C+13500+Puertollano!5e0!3m2!1ses!2ses!4v1",
-  coordinates: { lat: 38.6872, lng: -4.1078 },
-
-  // === HORARIOS ===
+  googleMapsUrl: "https://maps.google.com/?cid=10097526962216132953&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  googleMapsEmbed: "https://maps.google.com/maps?q=Reparaciones%20El%C3%A9ctricas%20Sevilla%20S.L.U%20%4039.1612%2C-3.03542&z=16&output=embed",
+  coordinates: {
+    lat: 39.1612,
+    lng: -3.03542
+  },
   schedule: [
-    { days: "Lunes - Viernes", hours: "10:00 - 20:00" },
-    { days: "Sábado", hours: "Cerrado" },
-    { days: "Domingo", hours: "Cerrado" },
+    {
+      days: "lunes - viernes",
+      hours: "8:00–21:00"
+    },
+    {
+      days: "sábado - domingo",
+      hours: "Cerrado"
+    }
   ],
-
-  // === REDES SOCIALES ===
   social: {
-    instagram: "https://www.instagram.com/centrodeesteticacym/",
-    facebook: "https://www.facebook.com/centrodeesteticacym/",
-    linkedin: null as string | null,
-    tiktok: null as string | null,
+    instagram: null,
+    facebook: null,
+    linkedin: null,
+    tiktok: null
   },
-
-  // === RESEÑAS GOOGLE ===
   reviews: {
-    rating: 4.7,
-    count: 190,
-    url: "#",
+    rating: 5,
+    count: 34,
+    url: "https://maps.google.com/?cid=10097526962216132953&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     featured: [
       {
-        author: "Eva León",
+        author: "Teresa Gimenez Fernandez",
         rating: 5,
-        text: "Increíble trabajo de micropigmentación. El resultado es muy natural y el trato inmejorable. Sin duda volveré para más tratamientos.",
-        date: "hace 2 semanas",
+        text: "Excelente trabajo de electricidad. Desde el primer contacto, demostró un alto nivel de profesionalidad y conocimiento. La instalación fue rápida y eficiente, y se aseguró de que todo funcionara perfectamente antes de irse. Además, fue muy amable y limpio. Sin duda, recomendaría sus servicios a cualquiera que necesite un electricista de confianza. ¡Gracias por tu gran trabajo!\"",
+        date: "Hace un año"
       },
       {
-        author: "Javier Padilla",
+        author: "Mar Esteban Domingo",
         rating: 5,
-        text: "Excelente profesionalidad en todos los tratamientos. Las instalaciones son muy modernas y el ambiente muy relajante.",
-        date: "hace 1 mes",
+        text: "Ha venido a solventar una urgencia y estaba en la puerta en solo 9 minutos. Además se ha esperado hasta que yo estaba segura de que todo quedara correctamente. Muy amable y un gran profesional. Recomiendo al 100%",
+        date: "Hace 2 meses"
       },
       {
-        author: "Melanie Ponce",
+        author: "Carmelo Ordóñez Benito",
         rating: 5,
-        text: "Me encantó el resultado del microblading. Quedé muy satisfecha con el trabajo realizado. Muy recomendable.",
-        date: "hace 1 mes",
+        text: "Enrique es un gran profesional, atento y rápido en cualquier incidencia, 100% recomendable.",
+        date: "Hace 1 mes"
       },
       {
-        author: "María Teresa Salguero",
+        author: "Rosario Correas Condes",
         rating: 5,
-        text: "El mejor centro de estética de Puertollano. Tratamientos de calidad y atención personalizada. Volveré seguro.",
-        date: "hace 2 meses",
+        text: "Ha venido en Navidad a repararnos la antena de televisión, muy buen profesional.",
+        date: "Hace 1 mes"
       },
-    ],
+      {
+        author: "Maria isabel Martinez",
+        rating: 5,
+        text: "Muy buen servicio ,rapidez y buena atención lo volveré a llamar",
+        date: "Hace 1 mes"
+      }
+    ]
   },
-
-  // === SERVICIOS ===
   services: [
     {
-      id: "micropigmentacion",
-      name: "Micropigmentación",
-      description: "Técnica avanzada de maquillaje semipermanente para cejas, labios y ojos. Resultados naturales y duraderos que realzan tu belleza.",
-      benefits: ["Resultados naturales", "Larga duración", "Mínimo mantenimiento"],
-      icon: "Sparkles",
+      id: "reparacion-averias",
+      name: "Reparación de Averías Eléctricas",
+      description: "Solucionamos cualquier avería eléctrica en tu hogar o negocio con respuesta inmediata. Desde cortes de luz hasta fallos en enchufes, interruptores o cuadros eléctricos. Nuestros electricistas diagnostican el problema rápidamente y lo reparan en el momento.",
+      benefits: [
+        "Respuesta en menos de 15 minutos",
+        "Diagnóstico preciso y rápido",
+        "Reparación inmediata garantizada"
+      ],
+      icon: "Zap"
     },
     {
-      id: "microblading",
-      name: "Microblading de Cejas",
-      description: "Técnica pelo a pelo para cejas perfectamente definidas. Efecto hiperrealista que simula el vello natural.",
-      benefits: ["Efecto pelo a pelo", "Cejas definidas", "Aspecto natural"],
-      icon: "Feather",
+      id: "instalaciones-electricas",
+      name: "Instalaciones Eléctricas Completas",
+      description: "Realizamos instalaciones eléctricas nuevas y renovaciones completas con materiales de primera calidad. Desde viviendas completas hasta puntos de luz adicionales. Trabajo limpio, eficiente y con todas las garantías.",
+      benefits: [
+        "Instalación rápida y eficiente",
+        "Materiales de máxima calidad",
+        "Todo perfectamente funcional"
+      ],
+      icon: "Zap"
     },
     {
-      id: "depilacion-laser",
-      name: "Depilación Láser",
-      description: "Eliminación definitiva del vello con tecnología láser de última generación. Tratamientos seguros y efectivos.",
-      benefits: ["Resultados permanentes", "Sin dolor", "Piel suave"],
-      icon: "Zap",
+      id: "cuadros-electricos",
+      name: "Cuadros Eléctricos y Automatismos",
+      description: "Instalación, reparación y actualización de cuadros eléctricos y sistemas de protección. Adaptamos tu instalación a la normativa vigente y mejoramos la seguridad de tu hogar o negocio con diferenciales y magnetotérmicos de última generación.",
+      benefits: [
+        "Instalación según normativa actual",
+        "Mayor seguridad eléctrica",
+        "Boletín eléctrico incluido"
+      ],
+      icon: "Zap"
     },
     {
-      id: "tratamientos-faciales",
-      name: "Tratamientos Faciales",
-      description: "Cuidados personalizados para cada tipo de piel. Hidratación profunda, antiedad y luminosidad para un rostro radiante.",
-      benefits: ["Piel rejuvenecida", "Hidratación profunda", "Luminosidad"],
-      icon: "Flower2",
+      id: "reparacion-antenas",
+      name: "Reparación de Antenas de TV",
+      description: "Servicio especializado en reparación de antenas de televisión, incluso en festivos y urgencias. Solucionamos problemas de señal, antenas dañadas o instalaciones defectuosas para que vuelvas a disfrutar de tu televisión sin problemas.",
+      benefits: [
+        "Disponible incluso en festivos",
+        "Reparación rápida y efectiva",
+        "Señal perfecta garantizada"
+      ],
+      icon: "Wind"
     },
     {
-      id: "tratamientos-corporales",
-      name: "Tratamientos Corporales",
-      description: "Tratamientos reductores, reafirmantes y anticelulíticos. Moldea tu silueta con las técnicas más avanzadas.",
-      benefits: ["Reduce centímetros", "Reafirma la piel", "Elimina celulitis"],
-      icon: "Heart",
+      id: "electricidad-urgente",
+      name: "Servicio Eléctrico Urgente 24/7",
+      description: "Electricistas de urgencia disponibles las 24 horas del día, todos los días del año. Atendemos emergencias eléctricas con tiempo de respuesta récord. Llegamos en minutos, evaluamos la situación y solucionamos el problema de inmediato.",
+      benefits: [
+        "Disponibilidad 24 horas",
+        "Llegada en menos de 10 minutos",
+        "Solución inmediata garantizada"
+      ],
+      icon: "Zap"
     },
     {
-      id: "manicura-pedicura",
-      name: "Manicura y Pedicura",
-      description: "Cuidado completo de manos y pies con esmaltes de alta calidad. Uñas perfectas con diseños personalizados.",
-      benefits: ["Uñas perfectas", "Manos cuidadas", "Diseños exclusivos"],
-      icon: "Hand",
+      id: "iluminacion",
+      name: "Instalación de Iluminación",
+      description: "Diseño e instalación de sistemas de iluminación interior y exterior. Desde puntos de luz adicionales hasta iluminación LED completa. Optimizamos el consumo eléctrico y mejoramos la eficiencia energética de tu hogar.",
+      benefits: [
+        "Iluminación eficiente y moderna",
+        "Reducción del consumo eléctrico",
+        "Instalación limpia y profesional"
+      ],
+      icon: "Zap"
     },
     {
-      id: "extensiones-pestanas",
-      name: "Extensiones de Pestañas",
-      description: "Mirada impactante con extensiones de pestañas pelo a pelo. Efecto natural o dramático según tu preferencia.",
-      benefits: ["Mirada intensa", "Efecto natural", "Sin máscara"],
-      icon: "Eye",
+      id: "boletines-electricos",
+      name: "Boletines Eléctricos Oficiales",
+      description: "Emisión de boletines eléctricos oficiales y certificados de instalación. Documentación necesaria para altas de luz, compraventas, alquileres y cumplimiento normativo. Trámites rápidos con todas las garantías legales.",
+      benefits: [
+        "Certificados oficiales homologados",
+        "Trámites rápidos y sencillos",
+        "Cumplimiento normativo garantizado"
+      ],
+      icon: "Hammer"
     },
     {
-      id: "maquillaje-profesional",
-      name: "Maquillaje Profesional",
-      description: "Maquillaje para eventos especiales, novias y sesiones fotográficas. Realza tu belleza para cada ocasión.",
-      benefits: ["Look personalizado", "Alta duración", "Acabado profesional"],
-      icon: "Palette",
-    },
+      id: "mantenimiento-electrico",
+      name: "Mantenimiento Eléctrico Preventivo",
+      description: "Revisiones periódicas de tu instalación eléctrica para prevenir averías y garantizar la seguridad. Detectamos problemas antes de que se conviertan en emergencias, ahorrándote tiempo y dinero en reparaciones urgentes.",
+      benefits: [
+        "Prevención de averías futuras",
+        "Mayor seguridad en tu hogar",
+        "Ahorro en reparaciones urgentes"
+      ],
+      icon: "Hammer"
+    }
   ],
-
-  // === PROCESO ===
   process: [
     {
       step: 1,
-      title: "Contacta",
-      description: "Solicita tu cita de consulta inicial por teléfono o WhatsApp",
+      title: "Contacto Inmediato",
+      description: "Llámanos al 687 00 37 19 o escríbenos describiendo tu problema eléctrico. Atendemos urgencias 24/7 con respuesta inmediata. Te confirmamos el tiempo de llegada, normalmente en menos de 15 minutos."
     },
     {
       step: 2,
-      title: "Consulta",
-      description: "Analizamos tus necesidades y diseñamos el tratamiento ideal para ti",
+      title: "Llegada Rápida y Diagnóstico",
+      description: "Nuestro electricista profesional llega a tu domicilio en tiempo récord. Evalúa la situación, identifica el problema con precisión y te explica la solución necesaria con presupuesto claro antes de comenzar."
     },
     {
       step: 3,
-      title: "Tratamiento",
-      description: "Realizamos el tratamiento con las técnicas más avanzadas y productos de calidad",
+      title: "Reparación Profesional",
+      description: "Ejecutamos el trabajo con materiales de calidad, técnicas profesionales y máxima limpieza. Nos aseguramos de que todo funcione perfectamente antes de dar por finalizado el servicio. Trabajo rápido pero sin prisas."
     },
     {
       step: 4,
-      title: "Resultados",
-      description: "Disfruta de resultados espectaculares y un seguimiento personalizado",
-    },
+      title: "Verificación y Garantía",
+      description: "Comprobamos contigo que todo queda correctamente funcionando y resolvemos cualquier duda. Te entregamos factura detallada y garantía por escrito del trabajo realizado. No nos vamos hasta que estés completamente satisfecho."
+    }
   ],
-
-  // === POR QUÉ ELEGIRNOS ===
   whyUs: [
     {
-      title: "Especialistas en Micropigmentación",
-      description: "Técnicas avanzadas de micropigmentación y microblading con resultados naturales y duraderos",
-      icon: "Award",
+      title: "Valoración Perfecta: 5 Estrellas",
+      description: "Contamos con 34 reseñas en Google, todas con 5 estrellas. Nuestros clientes destacan nuestra rapidez, profesionalidad, amabilidad y trabajo impecable. Una valoración perfecta que respalda la calidad de nuestro servicio eléctrico en Ciudad Real.",
+      icon: "Star"
     },
     {
-      title: "Tecnología de Vanguardia",
-      description: "Equipos de última generación para tratamientos más efectivos y seguros",
-      icon: "Cpu",
+      title: "Respuesta en Minutos, No Horas",
+      description: "Tiempo de llegada récord demostrado: hemos llegado en 9 minutos en urgencias reales. Mientras otros dicen 'el mismo día', nosotros llegamos en minutos. Disponibilidad 24/7 con electricistas distribuidos estratégicamente por Ciudad Real para respuesta inmediata.",
+      icon: "Clock"
     },
     {
-      title: "Atención Personalizada",
-      description: "Cada clienta recibe un tratamiento único adaptado a sus necesidades y deseos",
-      icon: "UserCheck",
+      title: "Profesionalidad y Limpieza Garantizada",
+      description: "Electricistas cualificados con alto nivel técnico que trabajan con orden y limpieza. Nos quedamos hasta verificar que todo funciona perfectamente y que tú estás completamente satisfecho. Materiales de calidad, trabajo impecable y trato cercano y amable.",
+      icon: "Award"
     },
     {
-      title: "Valoración 4.7 Estrellas",
-      description: "190 clientas satisfechas nos avalan con excelentes valoraciones en Google",
-      icon: "Star",
-    },
+      title: "Disponibles Incluso en Festivos",
+      description: "Urgencias eléctricas atendidas 365 días al año, incluidos Navidad y festivos. Cuando otros cierran, nosotros seguimos trabajando. Nuestros clientes nos han llamado en Navidad y hemos acudido inmediatamente. Compromiso total con tu tranquilidad.",
+      icon: "Shield"
+    }
   ],
-
-  // === EQUIPO ===
   team: [
     {
-      name: "Centro Estética CyM",
-      role: "Especialistas en Micropigmentación",
+      name: "Enrique",
+      role: "Electricista Profesional",
       image: "/images/team/placeholder.jpg",
-      bio: "Profesionales apasionadas por la belleza y el cuidado personal. Con años de experiencia en micropigmentación, microblading y tratamientos estéticos, nos dedicamos a realzar la belleza natural de cada clienta.",
-    },
+      bio: "Profesionales del hogar comprometidos con la calidad. En Reparaciones Eléctricas Sevilla S.L.U resolvemos cualquier problema de tu casa con rapidez, garantía y precios justos."
+    }
   ],
-
-  // === GALERÍA ===
   gallery: [
-    { src: "/images/gallery/local-fuera.webp", alt: "Fachada del Centro Estética CyM" },
-    { src: "/images/gallery/local-dentro.webp", alt: "Interior del centro - Recepción" },
-    { src: "/images/gallery/clinica-dentro1.webp", alt: "Sala de tratamientos" },
+    {
+      src: "/images/hero.webp",
+      alt: "Reparaciones Eléctricas Sevilla S.L.U - Imagen 1"
+    },
+    {
+      src: "/images/gallery/2.webp",
+      alt: "Reparaciones Eléctricas Sevilla S.L.U - Imagen 2"
+    },
+    {
+      src: "/images/gallery/3.webp",
+      alt: "Reparaciones Eléctricas Sevilla S.L.U - Imagen 3"
+    },
+    {
+      src: "/images/gallery/4.webp",
+      alt: "Reparaciones Eléctricas Sevilla S.L.U - Imagen 4"
+    },
+    {
+      src: "/images/gallery/5.webp",
+      alt: "Reparaciones Eléctricas Sevilla S.L.U - Imagen 5"
+    },
+    {
+      src: "/images/gallery/6.webp",
+      alt: "Reparaciones Eléctricas Sevilla S.L.U - Imagen 6"
+    },
+    {
+      src: "/images/gallery/7.webp",
+      alt: "Reparaciones Eléctricas Sevilla S.L.U - Imagen 7"
+    }
   ],
-
-  // === FAQ ===
   faq: [
     {
-      question: "¿Cuánto dura la micropigmentación?",
-      answer: "La micropigmentación puede durar entre 1 y 3 años dependiendo del tipo de piel, cuidados posteriores y la zona tratada. Ofrecemos retoques para mantener el resultado óptimo.",
+      question: "¿Cuánto tardan en llegar en una urgencia eléctrica?",
+      answer: "En Reparaciones Eléctricas Sevilla S.L.U tenemos tiempos de respuesta récord. Según nuestros clientes, hemos llegado en tan solo 9 minutos en emergencias. Normalmente estamos en tu domicilio en menos de 15 minutos desde tu llamada. Disponemos de electricistas en distintas zonas de Ciudad Real para garantizar una respuesta inmediata las 24 horas del día."
     },
     {
-      question: "¿Es doloroso el microblading de cejas?",
-      answer: "El procedimiento es prácticamente indoloro gracias a la aplicación de crema anestésica tópica. La mayoría de clientas describen la sensación como un ligero cosquilleo.",
+      question: "¿Atienden urgencias en festivos y fines de semana?",
+      answer: "Sí, estamos disponibles 24 horas al día, 7 días a la semana, incluidos festivos como Navidad. Entendemos que las urgencias eléctricas no entienden de horarios ni calendarios. Nuestros clientes nos han llamado incluso en Navidad y hemos acudido inmediatamente para solucionar sus problemas. Llámanos al 687 00 37 19 en cualquier momento."
     },
     {
-      question: "¿Cuántas sesiones necesito para la depilación láser?",
-      answer: "Generalmente se necesitan entre 6 y 8 sesiones espaciadas cada 4-6 semanas para obtener resultados óptimos. El número exacto depende del tipo de piel y vello.",
+      question: "¿Qué tipo de averías eléctricas reparan?",
+      answer: "En Reparaciones Eléctricas Sevilla S.L.U solucionamos todo tipo de problemas eléctricos: cortes de luz, cortocircuitos, cuadros eléctricos que saltan, enchufes e interruptores que no funcionan, instalaciones defectuosas, reparación de antenas de TV, y cualquier avería eléctrica doméstica o comercial. También realizamos instalaciones nuevas completas y emitimos boletines eléctricos oficiales."
     },
     {
-      question: "¿Qué cuidados necesito después de un tratamiento facial?",
-      answer: "Recomendamos evitar el sol directo, usar protección solar SPF50 y seguir la rutina de cuidados que te indicamos según tu tipo de piel.",
+      question: "¿Los presupuestos son gratuitos?",
+      answer: "Sí, nos desplazamos sin compromiso para evaluar tu problema eléctrico y te damos un presupuesto claro y cerrado antes de comenzar cualquier trabajo. No hay costes ocultos. Te explicamos exactamente qué necesitas, cuánto costará y cuánto tiempo llevará. Solo comenzamos cuando tú das tu aprobación al presupuesto."
     },
     {
-      question: "¿Ofrecéis tratamientos para novias?",
-      answer: "Sí, tenemos packs especiales para novias que incluyen tratamientos faciales, maquillaje de prueba y el día de la boda, manicura y más.",
+      question: "¿Ofrecen garantía en sus trabajos?",
+      answer: "Absolutamente. Todos los trabajos realizados por Reparaciones Eléctricas Sevilla S.L.U incluyen garantía por escrito. Utilizamos materiales de calidad certificados y técnicas profesionales que aseguran la durabilidad de nuestras reparaciones e instalaciones. Además, nos aseguramos de que todo funcione perfectamente antes de darnos por satisfechos y te entregamos factura detallada."
     },
     {
-      question: "¿Las extensiones de pestañas dañan mis pestañas naturales?",
-      answer: "No, cuando se aplican correctamente por profesionales cualificados, las extensiones no dañan las pestañas naturales. Usamos adhesivos de alta calidad y técnicas seguras.",
+      question: "¿Son electricistas profesionales certificados?",
+      answer: "Sí, todos nuestros electricistas son profesionales cualificados con amplia experiencia. Como demuestran nuestras 34 reseñas con 5 estrellas en Google, nuestros clientes destacan nuestro alto nivel de profesionalidad, conocimiento técnico y atención al detalle. Estamos autorizados para emitir boletines eléctricos oficiales y certificados de instalación."
     },
     {
-      question: "¿Cuánto dura una sesión de tratamiento facial?",
-      answer: "Dependiendo del tratamiento, las sesiones duran entre 45 y 90 minutos. Incluimos tiempo para la consulta inicial y recomendaciones personalizadas.",
+      question: "¿Dejan limpio después del trabajo?",
+      answer: "Por supuesto. La limpieza es una de las cualidades que más destacan nuestros clientes en sus reseñas. Nos aseguramos de trabajar con orden, protegemos tus muebles y superficies, y recogemos completamente al finalizar. Tu hogar quedará limpio, con el problema eléctrico resuelto y todo perfectamente funcional."
     },
     {
-      question: "¿Necesito cita previa?",
-      answer: "Sí, recomendamos siempre reservar cita previa para garantizar la disponibilidad y poder dedicarte el tiempo que mereces. Puedes reservar por teléfono o WhatsApp.",
-    },
+      question: "¿Trabajan en toda la zona de Ciudad Real?",
+      answer: "Sí, Reparaciones Eléctricas Sevilla S.L.U ofrece servicio en Ciudad Real y alrededores. Nuestra estrategia de distribución nos permite llegar rápidamente a cualquier punto de la ciudad, como demuestran nuestros tiempos de respuesta de menos de 15 minutos. Llámanos al 687 00 37 19 y confirmaremos inmediatamente nuestra disponibilidad para tu ubicación."
+    }
   ],
-
-  // === SEO ===
   seo: {
-    titleTemplate: "%s | Centro Estética CyM - Belleza en Puertollano",
-    defaultTitle: "Centro Estética CyM | Tu Centro de Belleza en Puertollano",
-    defaultDescription: "Centro de estética en Puertollano especializado en micropigmentación, microblading, depilación láser y tratamientos faciales. Profesionales cualificados. Cita previa: 629 61 04 71.",
+    titleTemplate: "%s | Reparaciones Eléctricas Sevilla S.L.U",
+    defaultTitle: "Electricista Urgente Ciudad Real | Reparaciones Eléctricas",
+    defaultDescription: "Electricistas urgentes en Ciudad Real. Respuesta en minutos, disponibilidad 24/7. Reparaciones, instalaciones y averías. 5★ en Google. Llama al 687 00 37 19.",
     keywords: [
-      "centro estética Puertollano",
-      "micropigmentación Puertollano",
-      "microblading cejas Puertollano",
-      "depilación láser Puertollano",
-      "tratamientos faciales Puertollano",
-      "extensiones pestañas Puertollano",
-      "maquillaje profesional",
-      "manicura pedicura",
-      "tratamientos corporales",
-      "belleza Puertollano",
-      "Centro Estética CyM",
-      "estética Ciudad Real",
+      "electricista Ciudad Real",
+      "electricista urgente Ciudad Real",
+      "Reparaciones Eléctricas Sevilla S.L.U",
+      "reparación averías eléctricas Ciudad Real",
+      "electricista 24 horas Ciudad Real",
+      "instalaciones eléctricas Ciudad Real",
+      "cuadros eléctricos Ciudad Real",
+      "boletines eléctricos Ciudad Real",
+      "electricista emergencias Ciudad Real",
+      "reparación antenas Ciudad Real",
+      "electricista profesional Ciudad Real",
+      "servicio eléctrico Ciudad Real Toledo"
     ],
-    ogImage: "/og-image.jpg",
+    ogImage: "/og-image.jpg"
   },
-
-  // === LEGAL ===
   legal: {
-    companyName: "Centro Estética CyM",
+    companyName: "Reparaciones Eléctricas Sevilla S.L.U",
     cif: "",
-    registeredAddress: "C. Numancia, 40, 13500 Puertollano, Ciudad Real",
+    registeredAddress: "C. Valle de Alcudia, 17, nave 2, 13700 Tomelloso, Ciudad Real, España, Ciudad Real, Toledo"
   },
-
-  // === UI COPY (driven by clinic type) ===
-  heroHeadline: ["Tu Centro de", "Belleza", "en Puertollano"],
-  heroDescription: "Realza tu belleza natural con tratamientos de micropigmentación, microblading y estética avanzada. Profesionales cualificadas y tecnología de vanguardia.",
-  specialty: "Micropigmentación",
-  ctaLabel: "Realza tu Belleza",
-  ctaHeadline: "¿Lista para brillar?",
-  ctaDescription: "Da el primer paso hacia tu mejor versión. Pide tu cita ahora y nuestro equipo te asesorará de forma personalizada.",
-  statsLabel: "Clientas",
-  schemaType: "BeautySalon",
+  heroHeadline: [
+    "Tu Profesional del",
+    "Hogar",
+    "en Ciudad Real"
+  ],
+  heroDescription: "Electricistas profesionales en Ciudad Real con respuesta urgente. Solucionamos averías eléctricas, instalaciones y reparaciones con tiempo de llegada récord. Disponibilidad inmediata, profesionales cualificados y trabajo garantizado.",
+  specialty: "Electricidad urgente",
+  ctaLabel: "Tu Hogar",
+  ctaHeadline: "¿Tienes una urgencia eléctrica ahora mismo?",
+  ctaDescription: "Llámanos al 687 00 37 19 y un electricista profesional estará en tu domicilio en minutos. Atendemos urgencias 24/7 en Ciudad Real.",
+  statsLabel: "Trabajos",
+  schemaType: "HomeAndConstructionBusiness",
   sectionCopy: {
     servicesLabel: "Nuestros Servicios",
-    servicesTitle: "Tratamientos especializados",
-    servicesDescription: "Técnicas avanzadas de estética y belleza para realzar tu imagen y cuidar de ti.",
+    servicesTitle: "Lo que hacemos por ti",
+    servicesDescription: "Soluciones profesionales para tu vehículo y hogar con garantía y precios transparentes.",
     processLabel: "Cómo Trabajamos",
-    processTitle: "Tu camino hacia la belleza en 4 pasos",
-    processDescription: "Un proceso simple y transparente diseñado para tu comodidad.",
+    processTitle: "Tu presupuesto en 4 pasos",
+    processDescription: "Un proceso claro y transparente para tu tranquilidad.",
     whyUsLabel: "Por Qué Elegirnos",
-    whyUsTitle: "Tu belleza, nuestra pasión",
-    whyUsDescription: "Combinamos experiencia, las mejores técnicas y un trato personalizado para realzar tu belleza natural.",
+    whyUsTitle: "Confianza y profesionalidad",
+    whyUsDescription: "Profesionales certificados, precios sin sorpresas y garantía en todos nuestros trabajos.",
     reviewsLabel: "Opiniones",
-    reviewsTitle: "Lo que dicen nuestras clientas",
-    galleryLabel: "Instalaciones",
-    galleryTitle: "Conoce nuestro centro",
-    galleryDescription: "Un espacio diseñado para tu bienestar y relajación",
+    reviewsTitle: "Lo que dicen nuestros clientes",
+    galleryLabel: "Trabajos",
+    galleryTitle: "Nuestros trabajos realizados",
+    galleryDescription: "Ejemplos de trabajos que hemos realizado para nuestros clientes",
     faqLabel: "FAQ",
     faqTitle: "Preguntas frecuentes",
-    faqDescription: "Resolvemos las dudas más comunes de nuestras clientas.",
+    faqDescription: "Resolvemos las dudas más comunes de nuestros clientes.",
     locationLabel: "Ubicación",
     locationTitle: "Cómo llegar",
     teamLabel: "Nuestro Equipo",
-    teamTitle: "Profesionales especializadas",
-    teamDescription: "Experiencia y pasión al servicio de tu belleza",
-  },
+    teamTitle: "Profesionales cualificados",
+    teamDescription: "Experiencia y compromiso al servicio de nuestros clientes"
+  }
 }
 
 export type Clinic = typeof clinic
